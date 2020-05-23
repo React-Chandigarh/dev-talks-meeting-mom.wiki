@@ -1,4 +1,4 @@
-## Steps to follow (ref)[https://github.com/React-Chandigarh/dev-talks-meeting-mom/issues/3]
+## Steps to follow [ref](https://github.com/React-Chandigarh/dev-talks-meeting-mom/issues/3)
 
 1. Select a topic
 2. Propose the topic to Dev-Talk team with a brief discussion on contents
